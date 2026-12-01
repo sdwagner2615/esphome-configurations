@@ -1,6 +1,6 @@
 {
   "name": "sdwagner2615.esphome-configurations",
-  "version": "0.16-2026.10.1",
+  "version": "0.16-2026.11.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP8266",
       "ota": {
         "path": "sonoff-s31-esp8266.ota.bin",
-        "md5": "27ce1bfa601ac464758dc190d8c5140e"
+        "md5": "f0ccb8da1d2945cd73a0b0ac5fbbaed4"
       },
       "parts": [
         {

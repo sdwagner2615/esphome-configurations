@@ -1,6 +1,6 @@
 {
   "name": "sdwagner2615.esphome-configurations",
-  "version": "0.16-2026.10.1",
+  "version": "0.16-2026.11.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
@@ -8,7 +8,7 @@
       "chipFamily": "ESP8266",
       "ota": {
         "path": "ikea-vindriktning-esp8266.ota.bin",
-        "md5": "e3433564483d5da0862e72f13d0c2eb0"
+        "md5": "d9b46e55ecd6bfaae57e1e72606be749"
       },
       "parts": [
         {
